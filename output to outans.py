@@ -11,8 +11,8 @@ os.makedirs(output_dir, exist_ok=True)
 
 # 対象のカラム
 columns_to_extract = [
-    "ExamNo", "ChapterNo", "SectionNo", "SectionName",
-    "Q1_No", "Q2_No", "Q3_No", "Q4_No", "Correct"
+    "ExamNo", "Correct", "Q1_No", "Q2_No", "Q3_No", "Q4_No",
+    "ChapterNo", "SectionNo", "SectionName"
 ]
 
 # Output配下のCSVファイルをすべて取得
